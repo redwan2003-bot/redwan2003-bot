@@ -1,65 +1,61 @@
-<h1 align="center">Hi 👋, I'm Redwan Ahmmed</h1>
-<h3 align="center">Hardware Specialist (R&D) & Backend Developer @ UIU Robotics Club</h3>
-
-<p align="center">
-  <a href="https://komarev.com/ghpvc/?username=redwan2003-bot">
-    <img src="https://komarev.com/ghpvc/?username=redwan2003-bot&label=Profile%20views&color=00FFFF&style=flat-square" alt="redwan2003-bot's profile views" />
-  </a>
-</p>
-
-<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-- Driven by precision—from deep-space analysis to micro-circuit optimization, I build systems where reliable backend logic meets robust hardware performance.
-- 🎓 BSc in Computer Science & Engineering @ United International University (UIU)
-- 🤖 Backend Developer (Software Team) & Hardware Specialist (R&D Team) @ UIU Robotics Club
-- 🛰️ 2× Bronze Honor – International Astronomy & Astrophysics Competition (IAAC) 2021, 2023
-- 🌌 Global Finalist – International Astronomy and Asteroid Search Campaign (IASC) 2019, 2020
-- 🛠 EasyEDA Campus Promotion Ambassador, promoting professional-grade PCB design workflows
-- I love designing high-torque robotic systems, optimizing PCB chassis motherboards, and building low-latency ESP32-based robotic backends.
-
-
-## 🧠 My Focus Areas
-- Hardware: PCB chassis motherboard optimization for Line Following Robot (LFR) series, high-torque robotic drive systems, focus on circuit integrity and mechanical durability for Robo Soccer, Robo Race, and project showcases.
-- Backend & Embedded: ESP32-based systems, low-latency communication protocols, C/C++, PSXLib, and backend services for robotics and IoT solutions.
-- Competitive Robotics: Consistent top-tier performer in KUET Bitfest, UIU CSE Fest, and intra-university robotics events.
-- Space Tech & Research: Astronomy and astrophysics competitions, asteroid search campaigns, and experience with UIU Mars Rover and CanSat teams.
-
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=redwan2003-bot&theme=highcontrast&hide_border=true&cache_seconds=86400" alt="redwan2003-bot's GitHub Streak" width="49%" />
-</p>
-
-
-
-
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="48" height="48" style="margin: 4px;" /></p>
-
-
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" alt="Vue.js" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
-
-
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="Django" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/laravel/laravel-ar21.svg" alt="Laravel" width="48" height="48" style="margin: 4px;" /></p>
-
-
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-
-
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /></p>
-
-
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/redwanahmmed/" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://wa.me/3871754550297" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/WhatsApp.svg" alt="WhatsApp" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:rahmmed2330756@bscse.uiu.ac.bd" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
-</picture>
-
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Bottom Line" width="100%" />
+
+# Redwan Ahmmed
+
+**Full-Stack & Embedded Systems Engineer · Founder & CEO @ Kerf 3D**
+
+Building end-to-end systems where custom hardware meets production software — from multi-layer PCBs and ESP32/ZMK firmware to Cloudflare Workers, Rust utilities, and AI developer tools.
+
+[[https://img.shields.io/badge/LinkedIn-Redwan%20Ahmmed-0A66C2?style=flat-square&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/redwanahmmed/)
+[[https://img.shields.io/badge/Kerf%203D-kerf3d.store-C25327?style=flat-square]](https://kerf3d.store)
+[[https://img.shields.io/badge/Email-reahs302444%40gmail.com-1D726B?style=flat-square&logo=gmail&logoColor=white]](mailto:reahs302444@gmail.com)
+
 </div>
 
+---
+
+### Currently
+
+- **Founder & CEO @ Kerf 3D** — Running a Dhaka-based 3D-printing studio, storefront (`kerf3d.store`), and custom hardware fabrication brand
+- **Full-Stack Developer @ ImprintID** — Building Shopify pricing, custom quote, and order apps with TypeScript, React Router, Cloudflare Workers, and Neon
+- **Hardware R&D Specialist @ UIU Robotics Club & Hardware Consultant @ HyperLine Robotics** — Designing competition-grade PCBs, ESP32 control systems, and low-latency robotics interfaces
+- **EasyEDA Pro Campus Brand Ambassador** — Mentoring 100+ engineering students on production-ready PCB layout and DRC workflows
+- **B.Sc. in Computer Science & Engineering** @ United International University (2023 – 2027)
+
+---
+
+### Selected Builds
+
+| Project | Domain | Stack | What It Does |
+| :--- | :--- | :--- | :--- |
+| **[Kerf_Keeb](https://github.com/redwan2003-bot/Kerf_Keeb)** | Hardware & Firmware | C, ZMK, PCB, CAD | 65-key low-profile wireless mechanical keyboard with custom PCB, 2.4 GHz dongle, and 3D-printable plate |
+| **[Esp32-Gateway-IoT](https://github.com/redwan2003-bot/Esp32-Gateway-IoT)** | Industrial IoT | C++, ESP32-S3, MQTT/TLS | Telemetry gateway streaming sensor data over MQTT/TLS into Node-RED, InfluxDB, and Grafana |
+| **[lil-bean-pwa](https://github.com/redwan2003-bot/lil-bean-pwa)** | Hardware Companion | JavaScript, PWA | Open-source iOS & Web PWA companion for the Lil Bean LB-01 tactile ecosystem |
+| **[GitSync](https://github.com/redwan2003-bot/GitSync)** | Full-Stack & AI | TypeScript, Next.js, Hono, Workers | Human-in-the-loop GitHub-to-LinkedIn publishing assistant with daily cron digests and native media upload |
+| **[ci-log-optimizer-mcp](https://github.com/redwan2003-bot/ci-log-optimizer-mcp)** | AI / DevOps | TypeScript, MCP | AI MCP server that compresses CI logs, extracts root causes, and summarizes pipeline runs |
+| **[HeadRoom](https://github.com/redwan2003-bot/HeadRoom)** | Systems | Rust, Windows API | Evidence-based Windows memory diagnostic and management utility with verifiable audit receipts |
+| **[Shopify-Pricing-App](https://github.com/redwan2003-bot/Shopify-Pricing-App)** | Production SaaS | TypeScript, React Router, Neon | ImprintID storefront pricing, quotes, and order workflow app on Cloudflare Workers |
+| **[ssh.redwan.dev](https://github.com/redwan2003-bot/ssh.redwan.dev)** | Terminal UI | Rust, ratatui, russh | Interactive personal portfolio served directly over SSH with Vim-style keybindings |
+
+---
+
+### Technical Stack
+
+- **Hardware & Embedded:** EasyEDA Pro (PCB Layout & DRC), ESP32 / ESP32-S3, STM32, C / C++, ZMK Firmware, PlatformIO, MQTT/TLS, Autodesk Fusion, 3D Manufacturing
+- **Full-Stack & Edge:** TypeScript, React, Next.js, React Router, Hono, Node.js, Cloudflare Workers & Queues, Prisma, PostgreSQL (Neon), MongoDB, Tailwind CSS, Shopify Liquid
+- **Systems & Desktop:** Rust (`ratatui`, `russh`), C# / .NET 9 (WinUI 3), Python, Tauri / WebHID, Docker, GitHub Actions
+
+---
+
+### Recognition
+
+- **KUET Bitfest '25** — National Finalist (Top 5)
+- **UIU CSE Fest '25** — National Finalist (Top 8)
+- **International Astronomy & Astrophysics Competition (IAAC)** — 2× Bronze Honor ('21, '23)
+- **International Asteroid Search Campaign (IASC)** — Global Finalist ('19, '20)
+
+---
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=redwan2003-bot&theme=dark&hide_border=true&background=121110&ring=C25327&fire=C25327&currStreakLabel=1D726B&cache_seconds=86400" alt="Redwan Ahmmed's GitHub Streak" />
+</p>
